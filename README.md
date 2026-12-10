@@ -176,7 +176,7 @@ const chitrarth: Developer = {
 
 <!--START_SECTION:activity-->
 
-1. 🔨 Recent commits and activity will appear here automatically after the GitHub Action runs.
+1. 🎉 Merged PR [#2](https://github.com/BlankNameUser/NexPlayer/pull/2) in [BlankNameUser/NexPlayer](https://github.com/BlankNameUser/NexPlayer)
 <!--END_SECTION:activity-->
 
 ---
