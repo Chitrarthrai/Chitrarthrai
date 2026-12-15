@@ -176,7 +176,7 @@ const chitrarth: Developer = {
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#4](https://github.com/BlankNameUser/NexPlayer/pull/4) in [BlankNameUser/NexPlayer](https://github.com/BlankNameUser/NexPlayer)
+1. 🎉 Merged PR [#1](https://github.com/BlankNameUser/NexplayerModuleDevelopmentKit/pull/1) in [BlankNameUser/NexplayerModuleDevelopmentKit](https://github.com/BlankNameUser/NexplayerModuleDevelopmentKit)
 <!--END_SECTION:activity-->
 
 ---
