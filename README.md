@@ -176,7 +176,7 @@ const chitrarth: Developer = {
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#1](https://github.com/BlankNameUser/NexplayerModuleDevelopmentKit/pull/1) in [BlankNameUser/NexplayerModuleDevelopmentKit](https://github.com/BlankNameUser/NexplayerModuleDevelopmentKit)
+1. 🚀 Published release [Modules for NexPlayer 5.1.0](https://github.com/Chitrarthrai/NexPlayerModules/releases/tag/v5.1.0) in [Chitrarthrai/NexPlayerModules](https://github.com/Chitrarthrai/NexPlayerModules)
 <!--END_SECTION:activity-->
 
 ---
