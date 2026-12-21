@@ -176,7 +176,7 @@ const chitrarth: Developer = {
 
 <!--START_SECTION:activity-->
 
-1. 🚀 Published release [Modules for NexPlayer 5.1.0](https://github.com/Chitrarthrai/NexPlayerModules/releases/tag/v5.1.0) in [Chitrarthrai/NexPlayerModules](https://github.com/Chitrarthrai/NexPlayerModules)
+1. 🚀 Published release [NexPlayer 5.3.0](https://github.com/BlankNameUser/NexPlayer/releases/tag/v5.3.0) in [BlankNameUser/NexPlayer](https://github.com/BlankNameUser/NexPlayer)
 <!--END_SECTION:activity-->
 
 ---
