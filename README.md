@@ -176,7 +176,7 @@ const chitrarth: Developer = {
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#1](https://github.com/Chitrarthrai/FinanceTask/pull/1) in [Chitrarthrai/FinanceTask](https://github.com/Chitrarthrai/FinanceTask)
+1. 💪 Opened PR [#2](https://github.com/Chitrarthrai/FinanceTask/pull/2) in [Chitrarthrai/FinanceTask](https://github.com/Chitrarthrai/FinanceTask)
 <!--END_SECTION:activity-->
 
 ---
