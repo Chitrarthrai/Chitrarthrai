@@ -176,7 +176,7 @@ const chitrarth: Developer = {
 
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#3](https://github.com/Chitrarthrai/FinanceTask/pull/3) in [Chitrarthrai/FinanceTask](https://github.com/Chitrarthrai/FinanceTask)
+1. 🚀 Published release [NexPlayer 7.6.0](https://github.com/OverhaulxNeel/NexPlayer/releases/tag/v7.6.0) in [OverhaulxNeel/NexPlayer](https://github.com/OverhaulxNeel/NexPlayer)
 <!--END_SECTION:activity-->
 
 ---
